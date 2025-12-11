@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Connection Settings</title>
+
+  <!-- Make sure this file exists in the same ui/ folder -->
+  <script src="sdpi-components.js"></script>
+
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 12px;
+      font-size: 13px;
+      color: white
+    }
+    .sdpi-item {
+      margin-bottom: 8px;
+    }
+    .sdpi-item-label {
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .sdpi-item-value input {
+      width: 100%;
+      padding: 4px;
+      font-size: 13px;
+      box-sizing: border-box;
+    }
+    .note {
+      font-size: 12px;
+      opacity: 0.8;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="sdpi-item">
+    <div class="sdpi-item-label">Destination IP</div>
+    <div class="sdpi-item-value">
+      <input
+        id="ipAddress"
+        type="text"
+        placeholder="127.0.0.1"
+        spellcheck="false"
+      />
+    </div>
+  </div>
+
+  <div class="note">
+    This IP address is stored as <code>ipAddress</code> in the action's settings.
+    Each button can have its own IP. Leave empty to use <code>127.0.0.1</code>.
+  </div>
+
+  <script>
+    (function () {
+      document.addEventListener("DOMContentLoaded", async () => {
+        if (!window.SDPIComponents) {
+          console.error("SDPIComponents not available – check sdpi-components.js path.");
+          return;
+        }
+
+        const { streamDeckClient } = SDPIComponents;
+        const ipInput = document.getElementById("ipAddress");
+
+        // Initialize from existing settings
+        try {
+          const settings = await streamDeckClient.getSettings();
+          const ipAddress = (settings && typeof settings.ipAddress === "string")
+            ? settings.ipAddress
+            : "";
+
+          ipInput.value = ipAddress;
+        } catch (err) {
+          console.error("Failed to get settings:", err);
+        }
+
+        // Save whenever the field changes (on blur / Enter)
+        const save = async () => {
+          const ipAddress = ipInput.value.trim();
+
+          try {
+            await streamDeckClient.setSettings({
+              ipAddress
+            });
+          } catch (err) {
+            console.error("Failed to set settings:", err);
+          }
+        };
+
+        ipInput.addEventListener("change", save);
+        ipInput.addEventListener("blur", save);
+        ipInput.addEventListener("keydown", (e) => {
+          if (e.key === "Enter") {
+            e.preventDefault();
+            save();
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

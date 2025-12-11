@@ -1,0 +1,303 @@
+{
+	"Name": "dwremote",
+	"Version": "0.1.0.0",
+	"Author": "fieldworkssoftware",
+	"Actions": [
+		{
+			"Name": "Source: Lynx",
+			"UUID": "com.fieldworkssoftware.dwremote.source.lynx",
+			"Icon": "imgs/actions/lynx/icon",
+			"Tooltip": "Set Source to 'lynx'",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/lynx/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Source: MeetPro",
+			"UUID": "com.fieldworkssoftware.dwremote.source.meetpro",
+			"Icon": "imgs/actions/meetpro/icon",
+			"Tooltip": "Set Source to 'meetpro'",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/meetpro/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Source: Flash",
+			"UUID": "com.fieldworkssoftware.dwremote.source.flash",
+			"Icon": "imgs/actions/Flash/icon",
+			"Tooltip": "Set Source to 'flash'",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/Flash/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Source: EagleEye",
+			"UUID": "com.fieldworkssoftware.dwremote.source.eagleeye",
+			"Icon": "imgs/actions/EagleEye/icon",
+			"Tooltip": "Set Source to 'EagleEye'",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/EagleEye/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Source: Hytek",
+			"UUID": "com.fieldworkssoftware.dwremote.source.hytek",
+			"Icon": "imgs/actions/Hytek/icon",
+			"Tooltip": "Set Source to 'Hytek'",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/Hytek/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Source: Blank",
+			"UUID": "com.fieldworkssoftware.dwremote.source.blank",
+			"Icon": "imgs/actions/Blank/icon",
+			"Tooltip": "Set Source to 'Blank'",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/Blank/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Style: Switch",
+			"UUID": "com.fieldworkssoftware.dwremote.style.switch",
+			"Icon": "imgs/actions/switch/icon",
+			"Tooltip": "Set style to Switch.",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/switch/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Style: Abbrev",
+			"UUID": "com.fieldworkssoftware.dwremote.style.abbrev",
+			"Icon": "imgs/actions/abbrev/icon",
+			"Tooltip": "Set style to abbrev.",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/abbrev/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Style: Big",
+			"UUID": "com.fieldworkssoftware.dwremote.style.big",
+			"Icon": "imgs/actions/big/icon",
+			"Tooltip": "Set style to big.",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/big/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Style: Twoline",
+			"UUID": "com.fieldworkssoftware.dwremote.style.twoline",
+			"Icon": "imgs/actions/twoline/icon",
+			"Tooltip": "Set style to twoline.",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/twoline/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Style: Image",
+			"UUID": "com.fieldworkssoftware.dwremote.style.image",
+			"Icon": "imgs/actions/image/icon",
+			"Tooltip": "Set style to image.",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/image/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Streaming: Large",
+			"UUID": "com.fieldworkssoftware.dwremote.streaming.large",
+			"Icon": "imgs/actions/large/icon",
+			"Tooltip": "Set streaming layout to Large.",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/large/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Streaming: Small Time",
+			"UUID": "com.fieldworkssoftware.dwremote.streaming.smalltime",
+			"Icon": "imgs/actions/smallTime/icon",
+			"Tooltip": "Set streaming layout to Small Time.",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/smallTime/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Streaming: Small",
+			"UUID": "com.fieldworkssoftware.dwremote.streaming.small",
+			"Icon": "imgs/actions/small/icon",
+			"Tooltip": "Set streaming layout to Small.",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/small/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Streaming: Hide All",
+			"UUID": "com.fieldworkssoftware.dwremote.streaming.hideall",
+			"Icon": "imgs/actions/hideAll/icon",
+			"Tooltip": "Set streaming layout to Hide All.",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/hideAll/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Streaming: Hide Time",
+			"UUID": "com.fieldworkssoftware.dwremote.streaming.hidetime",
+			"Icon": "imgs/actions/hideTime/icon",
+			"Tooltip": "Set streaming layout to Hide Time.",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/hideTime/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		},
+		{
+			"Name": "Streaming: Hide Results",
+			"UUID": "com.fieldworkssoftware.dwremote.streaming.hideresults",
+			"Icon": "imgs/actions/hideResults/icon",
+			"Tooltip": "Set streaming layout to Hide Results.",
+			"PropertyInspectorPath": "ui/ip-config.html",
+			"Controllers": [
+				"Keypad"
+			],
+			"States": [
+				{
+					"Image": "imgs/actions/hideResults/key",
+					"TitleAlignment": "bottom"
+				}
+			]
+		}
+	],
+	"Category": "dwremote",
+	"CategoryIcon": "imgs/plugin/category-icon",
+	"CodePath": "bin/plugin.js",
+	"Description": "DW Remote Remote",
+	"Icon": "imgs/plugin/marketplace",
+	"SDKVersion": 2,
+	"Software": {
+		"MinimumVersion": "6.5"
+	},
+	"OS": [
+		{
+			"Platform": "mac",
+			"MinimumVersion": "12"
+		},
+		{
+			"Platform": "windows",
+			"MinimumVersion": "10"
+		}
+	],
+	"Nodejs": {
+		"Version": "20",
+		"Debug": "enabled"
+	},
+	"UUID": "com.fieldworkssoftware.dwremote"
+}
